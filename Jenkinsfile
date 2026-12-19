@@ -15,7 +15,7 @@ pipeline{
     stage('test'){
       steps{
         echo "excuted automated tests"
-        bat '"C:\\Users\\manasvi\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"  unittest app'
+        bat '"C:\\Users\\manasvi\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" -m  unittest app'
       }
     }
     stage('run'){

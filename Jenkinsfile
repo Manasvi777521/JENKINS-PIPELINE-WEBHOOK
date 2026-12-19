@@ -9,18 +9,18 @@ pipeline{
     stage('build'){
       steps{
         echo "verifying python application"
-        bat 'python -m py_compile app.py'
+        bat '"C:\\Users\\manasvi\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" -m py_compile app.py'
       }
     }
     stage('test'){
       steps{
         echo "excuted automated tests"
-        bat 'python unittest app'
+        bat '"C:\\Users\\manasvi\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"  unittest app'
       }
     }
     stage('run'){
       steps{
-        bat 'python app.py'
+        bat '"C:\\Users\\manasvi\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"  app.py'
       }
     }
   }
